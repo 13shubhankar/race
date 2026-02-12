@@ -1,0 +1,8 @@
+<project xmlns="https://maven.apache.org/POM/4.0.0">
+<modelVersion>4.0.0</modelVersion>
+<groupID>com.example</groupID>
+<artifactID>demo</artifactID>
+<version>1.0</version>
+</project>
+
+
